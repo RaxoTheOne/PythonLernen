@@ -1,0 +1,12 @@
+name = input("An wen geht diese Nachricht? ")
+absender = input("wer ist der Absender? ")
+
+print(f"Hallo {name}")
+print("")
+print("Mit dieser E-Mail möchte ich dich über meine neue Adresse informieren.")
+print("")
+print("Carstennstraße 9a")
+print("12205 Berlin")
+print("Viele Grüße")
+print("")
+print(f"{absender}")
