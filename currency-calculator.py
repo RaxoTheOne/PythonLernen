@@ -1,0 +1,7 @@
+print("Herzlich Willkommen zum Währungsrechner!")
+print("")
+euro = input("Geben Sie den Betrag in Euro ein: ")
+dollar = 1.07 * float(euro)
+print(f"Der Betrag entspricht {dollar} Dollar.")
+print("")
+print("Vielen Dank für Ihre Nutzung!")
