@@ -1,0 +1,5 @@
+print("hallo Welt!")
+name = input("Bitte geben Sie Ihren Namen ein: ")
+print(f"Hallo {name}!")
+input("Bitte drücken Sie die Eingabetaste um fortzufahren...")
+print("Bis bald!")
